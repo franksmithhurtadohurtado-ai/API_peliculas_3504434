@@ -66,7 +66,39 @@ API_peliculas_3504434/
 ├── schemas.py          # Esquemas de validación Pydantic
 ├── requirements.txt    # Dependencias del proyecto
 └── .gitignore          # Exclusión de archivos sensibles (.env, venv/)
+
 ```
+
+
+```mermaid
+erDiagram
+    MOVIES {
+        INTEGER id PK "NOT NULL, INDEX, Auto-incrementable"
+        VARCHAR(150) titulo "NOT NULL - Título de la película"
+        VARCHAR(100) director "NOT NULL - Nombre del director"
+        VARCHAR(50) genero "NOT NULL - Género cinematográfico"
+        INTEGER duracion "NOT NULL - Duración en minutos"
+        INTEGER anio_estreno "NOT NULL - Año de lanzamiento"
+        VARCHAR(20) clasificacion "NOT NULL - Clasificación por edad"
+    }
+```
++-------------------------------------------------------------------+
+
+|                          TABLA: movies                            |
++------+---------------+--------------+-----------------------------+
+
+| Key  | Campo         | Tipo de Dato | Restricciones               |
++------+---------------+--------------+-----------------------------+
+
+| PK   | id            | INTEGER      | NOT NULL, INDEX, AUTOINCREMENT |
+|      | titulo        | VARCHAR(150) | NOT NULL                    |
+|      | director      | VARCHAR(100) | NOT NULL                    |
+|      | genero        | VARCHAR(50)  | NOT NULL                    |
+|      | duracion      | INTEGER      | NOT NULL                    |
+|      | anio_estreno  | INTEGER      | NOT NULL                    |
+|      | clasificacion | VARCHAR(20)  | NOT NULL                    |
++------+---------------+--------------+-----------------------------+
+
 
 ---
 
